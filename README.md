@@ -43,7 +43,7 @@ python -m unittest -v
 python preprocess.py --offline
 ```
 
-- 혹은 CLI로 다운로드 및 전처리(불가능할 경우 수동 다운로드):
+- 혹은 CLI로 다운로드 및 전처리(수동 다운로드 권장):
 ```bash
 kaggle auth login
 python preprocess.py
