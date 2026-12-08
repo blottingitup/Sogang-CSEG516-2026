@@ -20,7 +20,7 @@ python -m unittest -v
 ### 데이터 다운로드 및 전처리
 - 데이터: M5 Walmart Sales Data
 - 수동 다운로드(권장):
-  - [HuggingFace](https://huggingface.co/datasets/kashif/M5)(권장)
+  - [HuggingFace](https://huggingface.co/datasets/kashif/M5/tree/main)(권장)
   - [Kaggle](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data)
   - `calendar.csv`와 `sales_train_evaluation.csv`만 있으면 됨
   - 다운로드 이후에 `data/raw` 디렉토리에 저장
