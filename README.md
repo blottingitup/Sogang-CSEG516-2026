@@ -1,6 +1,12 @@
 # 실제 소매 판매 데이터를 활용한 강화학습 기반 동적 재고 관리 최적화
 [![Python](https://img.shields.io/badge/Python%203.10-3776AB?logo=python&logoColor=white)](https://docs.python.org/3.10/)
 
+### `Results/` 디렉토리에 대하여
+- `Results/` 디렉토리는 보고서에 사용된 실험의 결과들을 그대로 담고 있음
+- 실제 실행을 위해서는 `Results/` 디렉토리를 제외하고 `Project/` 디렉토리만 별개로 분리
+- `trajectories.csv`는 원본 데이터의 일부를 포함하므로 업로드하지 않음
+
+---
 ### 실행 전
 - 실행 환경: Python 3.10
 - 패키지 설치: `requirements.txt`
