@@ -4,6 +4,7 @@
 ### 실행 전
 - 실행 환경: Python 3.10
 - 패키지 설치: `requirements.txt`
+- 가상환경 사용 권장
 ```bash
 python -m pip install -r requirements.txt
 python -m unittest -v
