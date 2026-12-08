@@ -1,0 +1,27 @@
+{
+  "episodes": 2000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "extended": true,
+  "evaluation_split": "test",
+  "state_modes": [
+    "full",
+    "inventory"
+  ],
+  "horizon": 28,
+  "alpha": 0.1,
+  "gamma": 0.95,
+  "scale": 7.9897225077081195,
+  "store_id": "CA_1",
+  "product_id": "HOUSEHOLD_1_334",
+  "study_start": "2013-01-01",
+  "train_end_exclusive": "2015-09-01",
+  "val_end_exclusive": "2016-01-01",
+  "study_end": "2016-05-22",
+  "demand_definition": "observed_daily_sales_divided_by_train_mean"
+}
